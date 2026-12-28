@@ -1,0 +1,48 @@
+# WE TOW ANYTHING
+## TERMS OF USE
+
+Published under the name **Ditch Games** in Norway.
+
+By downloading, installing, or playing We Tow Anything ("the Game"), you agree to these terms.
+
+### 1. Personal Use and Content Creation
+
+You may download, install, and play the Game for personal use.
+
+You are free to create and share videos, livestreams, screenshots, and other content featuring the Game, including monetized content.
+
+You may not redistribute, sell, sublicense, or otherwise commercially exploit the Game itself, or claim ownership of the Game or its original content.
+
+### 2. Early Access and Disclaimer
+
+The Game is provided in Early Access and is still under development. Features, content, and functionality may change, and the Game may contain bugs or other issues.
+
+The Game is provided "as is" and, to the extent permitted by applicable law, without warranties of any kind.
+
+To the extent permitted by applicable law, Ditch Games shall not be liable for damages arising from the use of, or inability to use, the Game.
+
+### 3. Epic Online Services
+
+The Game uses Epic Online Services ("EOS"), provided by Epic Games, Inc., to support online functionality.
+
+Epic Games, its affiliates, and licensors provide EOS without warranties of any kind, whether express or implied. To the extent permitted by applicable law, they disclaim liability for damages arising from the Game or the use of EOS.
+
+### 4. Online Services and Privacy
+
+When using online features, the Game communicates with Epic Online Services. Epic may collect and process technical information necessary to provide these services, including your IP address and other connection-related information.
+
+For details about how Epic processes personal information, please refer to its Privacy Policy:
+
+https://legal.epicgames.com/epicgames/privacy-policy
+
+### 5. Third-Party Components
+
+The Game includes software, assets, and other components created or provided by third parties. These components may be subject to separate licences and terms.
+
+Applicable third-party licences are available in the Game under Settings → About.
+
+Where a third-party licence grants rights or imposes conditions relating to a component, that licence takes precedence over these terms for that component.
+
+### 6. Consumer Rights
+
+Nothing in these terms excludes, restricts, or limits any rights or protections you are entitled to under applicable consumer protection laws.
